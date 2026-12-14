@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shreya Malhotra — undergraduate student at Chitkara University, interested in AI, programming and technology.">
+  <title>Shreya Malhotra | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">SM<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="navigation" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">UNDERGRADUATE STUDENT · CHITKARA UNIVERSITY</p>
+        <h1>Hi, I'm <span>Shreya Malhotra.</span></h1>
+        <p class="hero-description">
+          I’m a first-year student exploring Artificial Intelligence, programming
+          and the ways technology can solve meaningful problems.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#about">Get to know me</a>
+          <a class="button button-outline" href="#certifications">View certifications</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="assets/profile-photo.jpg" alt="Portrait of Shreya Malhotra">
+        <div class="photo-note">Curious mind. Creative approach.</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>Learning, building and growing.</h2>
+      </div>
+      <p class="about-text">
+        I am currently pursuing my undergraduate studies at Chitkara University
+        in Artificial Intelligence & FT. I enjoy learning programming concepts,
+        exploring emerging technologies and developing my problem-solving skills.
+        I’m always open to opportunities that help me learn and gain practical experience.
+      </p>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+        <h2>Education</h2>
+      </div>
+      <div class="education-grid">
+        <article class="info-card">
+          <span class="card-kicker">CURRENT</span>
+          <h3>Chitkara University</h3>
+          <p>Undergraduate Programme · Artificial Intelligence & FT</p>
+          <p class="muted">First Year · Rajpura, Punjab</p>
+        </article>
+        <article class="info-card">
+          <span class="card-kicker">SENIOR SECONDARY</span>
+          <h3>Carmel Convent School</h3>
+          <p>Class XII</p>
+          <p class="score">80%</p>
+        </article>
+        <article class="info-card">
+          <span class="card-kicker">SECONDARY</span>
+          <h3>Carmel Convent School</h3>
+          <p>Class X</p>
+          <p class="score">94%</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section tinted-section" id="certifications">
+      <div class="section-heading">
+        <p class="eyebrow">CONTINUOUS LEARNING</p>
+        <h2>Certifications & achievements</h2>
+      </div>
+      <div class="cert-list">
+        <article class="cert-card">
+          <div>
+            <span class="card-kicker">COURSERA</span>
+            <h3>Programming in Python</h3>
+            <p>Completed an online course in Python programming.</p>
+          </div>
+          <a class="text-link" href="https://coursera.org/share/1c40fe252ec39c7e50277e0145303325" target="_blank" rel="noopener noreferrer">View certificate ↗</a>
+        </article>
+        <article class="cert-card">
+          <div>
+            <span class="card-kicker">CREDLY</span>
+            <h3>Digital badge</h3>
+            <p>View my verified digital badge and its issuer details.</p>
+          </div>
+          <a class="text-link" href="https://www.credly.com/badges/7e992d38-a8a5-46af-be10-39fbe41301ee/whatsapp" target="_blank" rel="noopener noreferrer">View badge ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2>Skills & interests</h2>
+      </div>
+      <div class="skills-list">
+        <span>Python</span>
+        <span>C Programming</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Artificial Intelligence</span>
+        <span>Problem-solving</span>
+        <span>Communication</span>
+        <span>Creative thinking</span>
+      </div>
+      <p class="small-note">These are learning areas and foundational skills; proficiency levels can be added as you gain experience.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Have an opportunity or idea?</h2>
+      <p>Feel free to reach out. I’d be happy to connect and learn.</p>
+      <div class="contact-links">
+        <a class="button button-primary" href="mailto:YOUR_EMAIL@example.com">Email me</a>
+        <a class="button button-outline" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+      <p class="small-note">Before publishing, replace the email placeholder and add your personal LinkedIn profile URL if you have one.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Shreya Malhotra · Built with HTML, CSS & JavaScript.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>
